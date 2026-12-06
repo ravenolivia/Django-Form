@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Student Submission Summary</h2>
+    <ul>
+        <li><strong>Student Name:</strong> {{ data.student_name|title }}</li>
+        <li><strong>Student ID:</strong> {{ data.student_id }}</li>
+        <li><strong>Major:</strong> {{ data.major|title }}</li>
+        <li><strong>Class Standing:</strong> {{ data.class_standing|title }}</li>
+        <li><strong>Programming Languages:</strong> {{ data.programming_languages|join:", "|title }}</li>
+    </ul>
+    <a href="{% url 'contact' %}">Back to Form</a>
+</body>
+</html>
